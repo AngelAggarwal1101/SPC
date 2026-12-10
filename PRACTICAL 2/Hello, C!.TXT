@@ -1,0 +1,18 @@
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments,
+experiment with main() function and basic syntax. Compile and run the program.
+Concept Used: Every C program follows a fixed structure: a header file, the main() function,
+statements that end with a semicolon, and a return statement at the end. Comments are only for
+the reader and the compiler ignores them. A single line comment starts with // and a multi-line
+comment is written between /* and */.
+Program:
+// Program to print Hello, C!
+#include <stdio.h>
+int main(void)
+{
+    printf("Hello, C!\n");   // prints the message and moves to a new line
+    return 0;
+}
+Conclusion:
+In this experiment I understood the basic structure of a C program and how comments are used.
+The output Hello, C! was printed correctly. I also noticed that a missing semicolon gives a
+compile error, so syntax has to be followed carefully
