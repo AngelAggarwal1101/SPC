@@ -1,0 +1,3 @@
+   Experiment No. 22.
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+Concept Used: An array stores multiple values of the same type in contiguous memory and is accessed by index starting from 0. A two-dimensional array is declared as a[rows][cols] and is processed with nested loops. For matrix addition, C[i][j] = A[i][j] + B[i][j].
