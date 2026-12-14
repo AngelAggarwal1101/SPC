@@ -1,0 +1,3 @@
+ Experiment No. 3.
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+Concept Used: Preprocessor directives start with # and are processed before compilation. #include copies a header file into the program, #define creates a symbolic constant or a macro that is replaced by its value wherever it is used. Comments are removed by the preprocessor.
