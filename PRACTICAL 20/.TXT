@@ -1,0 +1,3 @@
+              Experiment No. 20.
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Concept Used: Functions use function declaration (prototype), definition and call. Parameters can be passed by value (a copy is passed) or by address using pointers. Swapping two numbers needs call by reference, i.e. passing the addresses with & and receiving them in pointer parameters.
