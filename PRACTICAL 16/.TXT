@@ -1,0 +1,3 @@
+   Experiment No. 16.
+Aim: Write a program to print the following patterns: a) right-angled triangle of stars b) right-aligned (reverse) triangle of stars.
+Concept Used: Pattern programs use nested loops: the outer loop controls rows and the inner loop(s) control the spaces and stars printed in each row. In pattern (b) an extra inner loop prints (n - i) leading spaces so that the stars are right aligned.
