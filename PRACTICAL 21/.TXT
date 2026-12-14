@@ -1,0 +1,3 @@
+ Experiment No. 21.
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used: Storage classes decide the scope, lifetime and default value of a variable. auto: local, created on each function call. static: keeps its value between function calls (initialised once). register: requests storage in a CPU register for fast access. extern: refers to a global variable defined elsewhere.
